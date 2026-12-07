@@ -1,6 +1,6 @@
 [package]
 name = "mod-gearbox-veinminer"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 
 [dependencies]
@@ -12,4 +12,4 @@ log = "0.4"
 
 # The SDK build this mod is made for: `cargo horizon-mod update` moves it.
 [package.metadata.horizon]
-sdk = "dd67b76ff23e28c6d8e21859df600d31572f81a0"
+sdk = "f1bb66f353cf67f2aa4665293fc75c8d91186fc7"

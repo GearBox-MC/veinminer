@@ -26,15 +26,21 @@ Find **Vein Miner** on the Mods page of the Horizon launcher (Horizon's registry
 repository's [releases](../../releases), put it in your instance's `horizon-mods/` folder and add
 `mod.gearbox_veinminer:true` to `horizon-mods.txt`. Each release names the Horizon Nightly build it was made for.
 
+## Changes in 0.1.1
+
+- Rebuilt for Horizon Nightly 2026-11-22 (f1bb66f): current launchers link a wasm mod's calls by name, so 0.1.0 (built
+  for dd67b76) needs this build. No change in behaviour.
+
 ## Build
 
 ```sh
-cargo install --locked --git https://github.com/horizon-rust/horizon cargo-horizon-mod
-cargo horizon-mod build --wasm      # → target/horizon-mod/gearbox_veinminer.hmod
+cargo install --locked --git https://gitlab.com/horizon-rust/horizon --rev <build> cargo-horizon-mod
+HORIZON_SDK_BASE=https://dl.playhorizon.dev cargo horizon-mod build --wasm      # → target/horizon-mod/gearbox_veinminer.hmod
 ```
 
 `Cargo.toml` pins the Horizon SDK build (`[package.metadata.horizon] sdk`); `cargo horizon-mod update --horizon <build>`
-moves it to another Nightly.
+moves it to another Nightly. `HORIZON_SDK_BASE` reads the signed SDK from Horizon's download mirror; the tool checks
+its signature as usual.
 
 ## License
 
