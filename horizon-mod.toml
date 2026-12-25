@@ -1,6 +1,6 @@
 id = "gearbox_veinminer"
 name = "Vein Miner"
-version = "0.1.2"
+version = "0.1.3"
 description = "Hold the vein key while breaking a block to mine the whole connected vein, or dig in shapes (3x3, 5x5, tunnels, staircases). Enchantments apply per block and each block costs hunger. Inspired by FTB Ultimine; an independent reimplementation."
 authors = ["HerculeWu"]
 # A wasm mod: Rust in src/, built to mod.wasm by `cargo horizon-mod build --wasm` against the SDK build Cargo.toml pins, beside data/ and assets/.
@@ -10,5 +10,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "af2e12b5eeec2294552d1da60c8ce24495186fe37a2763a19a8af9a4b0ca22847b445ad0dd376839ef16336ab8ff699cec8655ef7505287a5eb6e7a5f61d7450"
+sha512 = "9d2e98da434db64da64d357cf60ac4df4eca01103af756b64dccdb4258525639d63b48c88474727cb049bf9b9bc6b69e8f402d2807e87bac25329a3673b1313e"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
